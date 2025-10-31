@@ -26,7 +26,7 @@ export default function Header({ cartCount, onCartClick }: HeaderProps) {
           </motion.div>
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex items-center gap-8">
+          {/* <div className="hidden md:flex items-center gap-8">
             <nav className="flex gap-6">
               <a
                 href="#"
@@ -47,7 +47,7 @@ export default function Header({ cartCount, onCartClick }: HeaderProps) {
                 Tentang
               </a>
             </nav>
-          </div>
+          </div> */}
 
           {/* Cart and Mobile Menu */}
           <div className="flex items-center gap-4">
